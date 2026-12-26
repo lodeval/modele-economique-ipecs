@@ -1,4 +1,4 @@
-'''# Modèle IPEC-S & Fonds Mutuel Contracyclique
+# Modèle IPEC-S & Fonds Mutuel Contracyclique
 **De la rente de rareté à la puissance productive collective : modélisation économique et simulation financière d'un système alternatif de financement de l'innovation.**
 
 [![License: MIT](https://shields.io)](https://opensource.org)
@@ -27,23 +27,23 @@ Ce dépôt contient **le Livre Blanc théorique** et **le moteur de simulation P
 ### 1. L'Indice de Performance Économique et Capacitaire Sociétal (IPEC-S)
 Calculé au sein d'une même **classe fonctionnelle** (service rendu identique, à qualité et durée de vie équivalentes) et normalisé autour de 1,00 :
 
-\[\text{IPEC-S}_i = \frac{S_i}{R_i \times K_i}\]
+$$\text{IPEC-S}_i = \frac{S_i}{R_i \times K_i}$$
 
-Avec \(K_i = 1 + K_{\text{substitution}} + K_{\text{évolutif}}\) intégrant l'inertie de remplacement statique et le verrouillage des métacapacités (fermeture des interfaces).
+Avec $$(K_i = 1 + K_{\text{substitution}} + K_{\text{évolutif}}$$) intégrant l'inertie de remplacement statique et le verrouillage des métacapacités (fermeture des interfaces).
 
-### 2. Règle d'allocation amont (\(\text{Priorité}_i\))
+### 2. Règle d'allocation amont $$(\text{Priorité}_i)$$
 Sélection des projets appliqués (60 % du budget, complétés par 25 % pour la recherche fondamentale et 15 % par loterie pondérée après filtre scientifique) :
 
-\[\text{Priorité}_i = \frac{\left(\sum_k \Delta \text{IPEC-S}_{i,k} \times V_{i,k}\right) \times P_i}{\text{Budget}_i \times (1 + r)^{t_i}}\]
+$$\text{Priorité}_i = \frac{\left(\sum_k \Delta \text{IPEC-S}_{i,k} \times V_{i,k}\right) \times P_i}{\text{Budget}_i \times (1 + r)^{t_i}}$$
 
 ### 3. Dividende Productif Sociétal (DPS) & Droit de vacance
 * **Auto-alimentation du Fonds :** Les entreprises adoptant une innovation libre financée par le Fonds conservent 75 % à 85 % de leurs économies nettes et reversent un DPS contracyclique pendant 5 ans à compter du seuil d'adoption effective :
 
-\[\text{DPS} = \tau_{\text{DPS}} \times G_{\text{additionnel vérifié}} \quad (\tau_{\text{DPS}} \in [15\%, 25\%])\]
+$$\text{DPS} = \tau_{\text{DPS}} \times G_{\text{additionnel vérifié}} \quad (\tau_{\text{DPS}} \in $$[15\%, 25\%])
 
-* **Restitution temporelle (Droit de vacance) :** Déclenchée uniquement au-delà d'un seuil tampon θ d'excédent capacitaire vérifié (\(E_{c,j}\)) à couverture des besoins sociaux constante (\(S_{t,j} \ge S_{\text{seuil},j}\)) :
+* **Restitution temporelle (Droit de vacance) :** Déclenchée uniquement au-delà d'un seuil tampon θ d'excédent capacitaire vérifié $$(E_{c,j})$$ à couverture des besoins sociaux constante $$(S_{t,j} \ge S_{\text{seuil},j})$$ :
 
-\[\Delta T_{\text{vacance}, j} = \lambda_t \times \max\left(0, E_{c,j} - \theta\right) \times H_{0,j}\]
+$$\Delta T_{\text{vacance}, j} = \lambda_t \times \max\left(0, E_{c,j} - \theta\right) \times H_{0,j}$$
 
 ---
 
@@ -103,4 +103,3 @@ Ce travail est un prototype de recherche ouverte. Les contributions, critiques m
 
 ---
 *Document et code placés sous licence libre (MIT / CC-BY-4.0) conformément au principe d'inappropriabilité de l'interface.*
- '''
